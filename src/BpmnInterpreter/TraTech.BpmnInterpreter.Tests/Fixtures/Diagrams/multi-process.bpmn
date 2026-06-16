@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions xmlns="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:omgdi="http://www.omg.org/spec/DD/20100524/DI" xmlns:omgdc="http://www.omg.org/spec/DD/20100524/DC" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="sid-38422fae-e03e-43a3-bef4-bd33b32041b2" targetNamespace="http://bpmn.io/bpmn" exporter="bpmn-js (https://demo.bpmn.io)" exporterVersion="18.16.0">
+	<collaboration id="Collaboration_0wudt39">
+		<participant id="Participant_1lklliz" name="Process 1" processRef="Process_1" />
+		<participant id="Participant_0uf3o5a" name="Process 2" processRef="Process_2" />
+	</collaboration>
+	<process id="Process_1" isExecutable="false">
+		<sequenceFlow id="Flow_1bodwil" sourceRef="StartEvent_1" targetRef="EndEvent_1" />
+		<startEvent id="StartEvent_1" name="Start 1">
+			<outgoing>Flow_1bodwil</outgoing>
+		</startEvent>
+		<endEvent id="EndEvent_1" name="End 1">
+			<incoming>Flow_1bodwil</incoming>
+		</endEvent>
+	</process>
+	<process id="Process_2" isExecutable="false">
+		<startEvent id="StartEvent_2" name="Start 2">
+			<outgoing>Flow_0j8oieh</outgoing>
+		</startEvent>
+		<sequenceFlow id="Flow_0j8oieh" sourceRef="StartEvent_2" targetRef="EndEvent_2" />
+		<endEvent id="EndEvent_2" name="End 2">
+			<incoming>Flow_0j8oieh</incoming>
+		</endEvent>
+	</process>
+	<bpmndi:BPMNDiagram id="BpmnDiagram_1">
+		<bpmndi:BPMNPlane id="BpmnPlane_1" bpmnElement="Collaboration_0wudt39">
+			<bpmndi:BPMNShape id="Participant_1lklliz_di" bpmnElement="Participant_1lklliz" isHorizontal="true">
+				<omgdc:Bounds x="160" y="60" width="320" height="170" />
+				<bpmndi:BPMNLabel />
+			</bpmndi:BPMNShape>
+			<bpmndi:BPMNShape id="StartEvent_1y45yut_di" bpmnElement="StartEvent_1">
+				<omgdc:Bounds x="212" y="122" width="36" height="36" />
+				<bpmndi:BPMNLabel>
+					<omgdc:Bounds x="214" y="165" width="33" height="14" />
+				</bpmndi:BPMNLabel>
+			</bpmndi:BPMNShape>
+			<bpmndi:BPMNShape id="Event_0e9fk69_di" bpmnElement="EndEvent_1">
+				<omgdc:Bounds x="412" y="122" width="36" height="36" />
+				<bpmndi:BPMNLabel>
+					<omgdc:Bounds x="416" y="165" width="29" height="14" />
+				</bpmndi:BPMNLabel>
+			</bpmndi:BPMNShape>
+			<bpmndi:BPMNEdge id="Flow_1bodwil_di" bpmnElement="Flow_1bodwil">
+				<omgdi:waypoint x="248" y="140" />
+				<omgdi:waypoint x="412" y="140" />
+			</bpmndi:BPMNEdge>
+			<bpmndi:BPMNShape id="BPMNShape_0wlthr8" bpmnElement="Participant_0uf3o5a" isHorizontal="true">
+				<omgdc:Bounds x="160" y="290" width="320" height="170" />
+				<bpmndi:BPMNLabel />
+			</bpmndi:BPMNShape>
+			<bpmndi:BPMNShape id="BPMNShape_1r46njl" bpmnElement="StartEvent_2">
+				<omgdc:Bounds x="212" y="352" width="36" height="36" />
+				<bpmndi:BPMNLabel>
+					<omgdc:Bounds x="214" y="395" width="33" height="14" />
+				</bpmndi:BPMNLabel>
+			</bpmndi:BPMNShape>
+			<bpmndi:BPMNShape id="BPMNShape_1k2qhp0" bpmnElement="EndEvent_2">
+				<omgdc:Bounds x="412" y="352" width="36" height="36" />
+				<bpmndi:BPMNLabel>
+					<omgdc:Bounds x="416" y="395" width="29" height="14" />
+				</bpmndi:BPMNLabel>
+			</bpmndi:BPMNShape>
+			<bpmndi:BPMNEdge id="BPMNEdge_12gcgph" bpmnElement="Flow_0j8oieh">
+				<omgdi:waypoint x="248" y="370" />
+				<omgdi:waypoint x="412" y="370" />
+			</bpmndi:BPMNEdge>
+		</bpmndi:BPMNPlane>
+	</bpmndi:BPMNDiagram>
+</definitions>
